@@ -1,0 +1,87 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Release signing material must come only from protected environment variables / CI secrets.
+// No keystore passwords, aliases, or private key files are stored in source control or prompts.
+def releaseKeyStoreFile = rootProject.file("../signing/bitanime-release.keystore")
+def releaseStorePassword = System.getenv("KEYSTORE_PASSWORD")
+def releaseKeyAlias = System.getenv("KEY_ALIAS")
+def releaseKeyPassword = System.getenv("KEY_PASSWORD")
+def releaseSigningConfigured = releaseKeyStoreFile.isFile() &&
+        [releaseStorePassword, releaseKeyAlias, releaseKeyPassword].every { it != null && !it.trim().isEmpty() }
+
+android {
+    namespace "com.bitanime.pro"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.bitanime.pro"
+        minSdk 23
+        targetSdk 35
+        versionCode 149
+        versionName "136.0"
+
+        // Derive public GitHub Releases OTA endpoint from CI/environment (never hardcoded or guessed)
+        def otaRepo = (System.getenv("BITANIME_OTA_REPO") ?: System.getenv("GITHUB_REPOSITORY") ?: "").trim()
+        def otaManifestUrl = otaRepo ? "https://github.com/${otaRepo}/releases/latest/download/latest.json" : ""
+        def otaReleasesUrl = otaRepo ? "https://github.com/${otaRepo}/releases" : ""
+        resValue "string", "ota_manifest_url", otaManifestUrl
+        resValue "string", "ota_releases_page_url", otaReleasesUrl
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    signingConfigs {
+        release {
+            if (releaseSigningConfigured) {
+                storeFile releaseKeyStoreFile
+                storePassword releaseStorePassword
+                keyAlias releaseKeyAlias
+                keyPassword releaseKeyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (releaseSigningConfigured) {
+                signingConfig signingConfigs.release
+            } else {
+                logger.lifecycle("Release signing is not configured. Provide KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD and a protected keystore in CI.")
+            }
+        }
+    }
+
+    packaging {
+        jniLibs {
+            pickFirsts += ["lib/**/libc++_shared.so"]
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.core:core:1.15.0'
+    implementation 'androidx.activity:activity:1.9.2'
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'org.videolan.android:libvlc-all:3.6.0'
+    implementation 'androidx.media3:media3-exoplayer:1.4.1'
+    implementation 'androidx.media3:media3-ui:1.4.1'
+}
+
+
+// Keep legacy Kotlin adapter jars out of the APK; they duplicate classes
+// already provided by the unified kotlin-stdlib pulled by LibVLC dependencies.
+configurations.configureEach {
+    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk7'
+    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk8'
+}

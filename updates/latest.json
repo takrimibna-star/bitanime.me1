@@ -1,0 +1,16 @@
+{
+  "versionName": "136.0",
+  "versionCode": 149,
+  "apkAssetName": "BitAnime-Pro-v136.0-Release-Signed.apk",
+  "apkUrl": "REPLACE_BY_GITHUB_ACTIONS_WITH_HTTPS_RELEASE_URL",
+  "apkSizeBytes": 0,
+  "sha256": "REPLACE_BY_GITHUB_ACTIONS_WITH_REAL_64_CHAR_SHA256",
+  "releaseNotes": [
+    "v136.0 Strict Anti-Same-Poster Guard: Season 2+ NEVER reuses Season 1's poster URL in PosterService.get() or applyResolvedToDomAndState()",
+    "Chronological & Deduplicated Watch Order Guard: removes duplicate season entries and orders seasons chronologically by release year / ID",
+    "Added v136 guard migration & bumped build to v136.0 (149) with tools/build-canon.mjs workflow ready"
+  ],
+  "minimumSupportedVersionCode": 94,
+  "mandatory": false,
+  "publishedAt": "REPLACE_BY_GITHUB_ACTIONS_WITH_ISO8601_UTC"
+}

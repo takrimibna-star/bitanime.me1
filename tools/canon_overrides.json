@@ -1,0 +1,4 @@
+{
+  "_help": "Force the exact AniList ID of a franchise ROOT (its first season). Example: \"Wistoria: Wand and Sword\": 158927. Then run: node tools/build-canon.mjs",
+  "_example_do_not_use": 0
+}

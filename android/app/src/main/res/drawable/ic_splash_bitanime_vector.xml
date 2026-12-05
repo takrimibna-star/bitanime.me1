@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <!-- Android 12+ Splash Safe Zone (Centered 108dp Rounded Crimson Emblem + Crisp Vector B) -->
+    <path
+        android:fillColor="#E11D48"
+        android:pathData="M116,90 L172,90 C186.36,90 198,101.64 198,116 L198,172 C198,186.36 186.36,198 172,198 L116,198 C101.64,198 90,186.36 90,172 L90,116 C90,101.64 101.64,90 116,90 Z" />
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M116,90 L172,90 C186.36,90 198,101.64 198,116 L198,130 C166,144 122,144 90,130 L90,116 C90,101.64 101.64,90 116,90 Z" />
+    <!-- Pure Crisp Geometric Vector 'B' -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M121.5,115.5 L146.5,115.5 C157.8,115.5 165.0,121.2 165.0,130.5 C165.0,136.6 161.4,141.1 155.8,143.1 C163.1,145.0 167.6,150.3 167.6,158.0 C167.6,168.4 159.5,175.0 147.2,175.0 L121.5,175.0 Z M134.8,139.0 L146.2,139.0 C150.9,139.0 153.8,136.6 153.8,132.7 C153.8,128.9 150.9,126.6 146.2,126.6 L134.8,126.6 Z M134.8,163.8 L147.6,163.8 C153.0,163.8 156.4,161.1 156.4,156.6 C156.4,152.1 153.0,149.4 147.6,149.4 L134.8,149.4 Z" />
+</vector>

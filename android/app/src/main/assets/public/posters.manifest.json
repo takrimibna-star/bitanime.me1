@@ -1,0 +1,7380 @@
+{
+  "schema": 1,
+  "version": "136.0",
+  "generatedAt": "2026-12-04T06:32:49Z",
+  "builtLocalAssets": false,
+  "allowHosts": [
+    "s4.anilist.co",
+    "cdn.myanimelist.net",
+    "media.kitsu.app"
+  ],
+  "entries": {
+    "seed_demon_slayer": {
+      "title": "Demon Slayer",
+      "normTitle": "demon slayer",
+      "alias": "Kimetsu no Yaiba",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_demon_slayer.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1: Unwavering Resolve",
+          "anilistId": 101922,
+          "malId": 38000,
+          "local": "posters/seed_demon_slayer_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Mugen Train Arc / Movie",
+          "anilistId": 112151,
+          "malId": 40456,
+          "local": "posters/seed_demon_slayer_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1704/106947l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Season 2: Entertainment District",
+          "anilistId": 142329,
+          "malId": 47778,
+          "local": "posters/seed_demon_slayer_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1908/120036l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Season 3: Swordsmith Village",
+          "anilistId": 145139,
+          "malId": 51019,
+          "local": "posters/seed_demon_slayer_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1765/135099l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 4,
+          "name": "Season 4: Hashira Training",
+          "anilistId": 166240,
+          "malId": 55701,
+          "local": "posters/seed_demon_slayer_s4.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1565/142711l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 5,
+          "name": "Infinity Castle Trilogy",
+          "anilistId": 178788,
+          "malId": 59192,
+          "local": "posters/seed_demon_slayer_s5.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1681/148216l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_dandadan": {
+      "title": "Dandadan",
+      "normTitle": "dandadan",
+      "alias": "Dandadan",
+      "category": "action",
+      "anilistId": 171018,
+      "malId": 57334,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_dandadan.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1584/143719l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 171018,
+          "malId": 57334,
+          "local": "posters/seed_dandadan_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1584/143719l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 185660,
+          "malId": 60543,
+          "local": "posters/seed_dandadan_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1482/148292l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_solo_leveling": {
+      "title": "Solo Leveling",
+      "normTitle": "solo leveling",
+      "alias": "Ore dake Level Up na Ken",
+      "category": "action",
+      "anilistId": 151807,
+      "malId": 52299,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_solo_leveling.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1801/142390l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 151807,
+          "malId": 52299,
+          "local": "posters/seed_solo_leveling_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1801/142390l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2: Arise from the Shadow",
+          "anilistId": 176496,
+          "malId": 58567,
+          "local": "posters/seed_solo_leveling_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1448/147351l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_chainsaw_man": {
+      "title": "Chainsaw Man",
+      "normTitle": "chainsaw man",
+      "alias": "Chainsaw Man",
+      "category": "action",
+      "anilistId": 127230,
+      "malId": 44511,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_chainsaw_man.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 127230,
+          "malId": 44511,
+          "local": "posters/seed_chainsaw_man_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Reze Arc Movie",
+          "anilistId": 171627,
+          "malId": 57555,
+          "local": "posters/seed_chainsaw_man_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1763/150638l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_one_piece": {
+      "title": "One Piece",
+      "normTitle": "one piece",
+      "alias": "One Piece",
+      "category": "action",
+      "anilistId": 21,
+      "malId": 21,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_one_piece.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "One Piece (TV Series)",
+          "anilistId": 21,
+          "malId": 21,
+          "local": "posters/seed_one_piece_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_jujutsu_kaisen": {
+      "title": "Jujutsu Kaisen",
+      "normTitle": "jujutsu kaisen",
+      "alias": "Jujutsu Kaisen",
+      "category": "action",
+      "anilistId": 113415,
+      "malId": 40748,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_jujutsu_kaisen.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 113415,
+          "malId": 40748,
+          "local": "posters/seed_jujutsu_kaisen_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Jujutsu Kaisen 0",
+          "anilistId": 131573,
+          "malId": 48561,
+          "local": "posters/seed_jujutsu_kaisen_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1121/119044l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Season 2: Shibuya Incident",
+          "anilistId": 145064,
+          "malId": 51009,
+          "local": "posters/seed_jujutsu_kaisen_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1792/138022l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Season 3: Culling Game",
+          "anilistId": 172463,
+          "malId": 57658,
+          "local": "posters/seed_jujutsu_kaisen_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1361/142371l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_bleach": {
+      "title": "Bleach",
+      "normTitle": "bleach",
+      "alias": "Bleach",
+      "category": "action",
+      "anilistId": 269,
+      "malId": 269,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_bleach.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/3/40451l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Bleach (Original)",
+          "anilistId": 269,
+          "malId": 269,
+          "local": "posters/seed_bleach_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/3/40451l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "TYBW Part 1: Blood Warfare",
+          "anilistId": 116674,
+          "malId": 41467,
+          "local": "posters/seed_bleach_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1764/126627l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "TYBW Part 2: The Separation",
+          "anilistId": 159322,
+          "malId": 53998,
+          "local": "posters/seed_bleach_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1164/138058l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "TYBW Part 3: The Conflict",
+          "anilistId": 169755,
+          "malId": 56784,
+          "local": "posters/seed_bleach_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1595/144074l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_attack_on_titan": {
+      "title": "Attack on Titan",
+      "normTitle": "attack on titan",
+      "alias": "Shingeki no Kyojin",
+      "category": "action",
+      "anilistId": 16498,
+      "malId": 16498,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_attack_on_titan.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/10/47347l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 16498,
+          "malId": 16498,
+          "local": "posters/seed_attack_on_titan_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/47347l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 20958,
+          "malId": 25777,
+          "local": "posters/seed_attack_on_titan_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/4/84177l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Season 3 Part 1",
+          "anilistId": 99147,
+          "malId": 35760,
+          "local": "posters/seed_attack_on_titan_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1173/92110l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Season 3 Part 2",
+          "anilistId": 104578,
+          "malId": 38524,
+          "local": "posters/seed_attack_on_titan_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1517/100633l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 4,
+          "name": "Final Season Part 1",
+          "anilistId": 110277,
+          "malId": 40028,
+          "local": "posters/seed_attack_on_titan_s4.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1000/110531l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 5,
+          "name": "Final Season Part 2",
+          "anilistId": 131681,
+          "malId": 48583,
+          "local": "posters/seed_attack_on_titan_s5.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1948/120625l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 6,
+          "name": "The Final Chapters",
+          "anilistId": 146984,
+          "malId": 51535,
+          "local": "posters/seed_attack_on_titan_s6.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1279/131078l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_naruto_shippuden": {
+      "title": "Naruto Shippuden",
+      "normTitle": "naruto shippuden",
+      "alias": "Naruto: Shippuuden",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_naruto_shippuden.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1565/111305l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Naruto (Original)",
+          "anilistId": 20,
+          "malId": 20,
+          "local": "posters/seed_naruto_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/13/17405l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Naruto Shippuden",
+          "anilistId": 1735,
+          "malId": 1735,
+          "local": "posters/seed_naruto_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1565/111305l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "The Last: Naruto the Movie",
+          "anilistId": 16870,
+          "malId": 16870,
+          "local": "posters/seed_naruto_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/67631l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Boruto",
+          "anilistId": 97938,
+          "malId": 34566,
+          "local": "posters/seed_naruto_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/9/84460l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_kaiju_no_8": {
+      "title": "Kaiju No. 8",
+      "normTitle": "kaiju no 8",
+      "alias": "Kaijuu 8-gou",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_kaiju_no_8.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1370/140362l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_kaiju_no_8.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1370/140362l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_vinland_saga": {
+      "title": "Vinland Saga",
+      "normTitle": "vinland saga",
+      "alias": "Vinland Saga",
+      "category": "action",
+      "anilistId": 101348,
+      "malId": 37521,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_vinland_saga.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 101348,
+          "malId": 37521,
+          "local": "posters/seed_vinland_saga_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 136430,
+          "malId": 49387,
+          "local": "posters/seed_vinland_saga_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1170/124312l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_hunter_x_hunter": {
+      "title": "Hunter x Hunter",
+      "normTitle": "hunter x hunter",
+      "alias": "Hunter x Hunter (2011)",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_hunter_x_hunter.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_hunter_x_hunter.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_wind_breaker": {
+      "title": "Wind Breaker",
+      "normTitle": "wind breaker",
+      "alias": "Wind Breaker",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_wind_breaker.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1438/141816l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_wind_breaker.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1438/141816l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_sakamoto_days": {
+      "title": "Sakamoto Days",
+      "normTitle": "sakamoto days",
+      "alias": "Sakamoto Days",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_sakamoto_days.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1067/147240l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_sakamoto_days.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1067/147240l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_fire_force": {
+      "title": "Fire Force",
+      "normTitle": "fire force",
+      "alias": "Enen no Shouboutai",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_fire_force.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1664/103275l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_fire_force.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1664/103275l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_akame_ga_kill": {
+      "title": "Akame ga Kill!",
+      "normTitle": "akame ga kill",
+      "alias": "",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_akame_ga_kill.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1429/95946l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_akame_ga_kill.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1429/95946l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_bungo_stray_dogs": {
+      "title": "Bungo Stray Dogs",
+      "normTitle": "bungo stray dogs",
+      "alias": "Bungou Stray Dogs",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_bungo_stray_dogs.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/3/79409l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_bungo_stray_dogs.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/3/79409l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_samurai_champloo": {
+      "title": "Samurai Champloo",
+      "normTitle": "samurai champloo",
+      "alias": "",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_samurai_champloo.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1375/121599l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_samurai_champloo.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1375/121599l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_dororo": {
+      "title": "Dororo",
+      "normTitle": "dororo",
+      "alias": "",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_dororo.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1879/100467l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_dororo.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1879/100467l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_gachiakuta": {
+      "title": "Gachiakuta",
+      "normTitle": "gachiakuta",
+      "alias": "",
+      "category": "action",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_gachiakuta.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_gachiakuta.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_spy_x_family": {
+      "title": "Spy x Family",
+      "normTitle": "spy x family",
+      "alias": "Spy x Family",
+      "category": "hindidub",
+      "anilistId": 140960,
+      "malId": 50265,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_spy_x_family.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1 Part 1 & 2",
+          "anilistId": 140960,
+          "malId": 50265,
+          "local": "posters/seed_spy_x_family_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 158927,
+          "malId": 53887,
+          "local": "posters/seed_spy_x_family_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1506/138982l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Code: White",
+          "anilistId": 158928,
+          "malId": 53888,
+          "local": "posters/seed_spy_x_family_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1918/140173l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_fullmetal_alchemist_brotherhood": {
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "normTitle": "fullmetal alchemist brotherhood",
+      "alias": "Fullmetal Alchemist: Brotherhood",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_fullmetal_alchemist_brotherhood.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1208/94745l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_fullmetal_alchemist_brotherhood.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1208/94745l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_black_clover": {
+      "title": "Black Clover",
+      "normTitle": "black clover",
+      "alias": "Black Clover",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_black_clover.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/2/88336l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_black_clover.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/2/88336l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_apothecary_diaries": {
+      "title": "The Apothecary Diaries",
+      "normTitle": "the apothecary diaries",
+      "alias": "Kusuriya no Hitorigoto",
+      "category": "hindidub",
+      "anilistId": 161645,
+      "malId": 54492,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_apothecary_diaries.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1708/138033l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 161645,
+          "malId": 54492,
+          "local": "posters/seed_the_apothecary_diaries_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1708/138033l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 176301,
+          "malId": 58514,
+          "local": "posters/seed_the_apothecary_diaries_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_dr_stone": {
+      "title": "Dr. Stone",
+      "normTitle": "dr stone",
+      "alias": "Dr. Stone",
+      "category": "hindidub",
+      "anilistId": 105333,
+      "malId": 38691,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_dr_stone.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1613/102576l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 105333,
+          "malId": 38691,
+          "local": "posters/seed_dr_stone_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1613/102576l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Stone Wars (Season 2)",
+          "anilistId": 113936,
+          "malId": 40852,
+          "local": "posters/seed_dr_stone_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1711/110614l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "New World (Season 3)",
+          "anilistId": 131518,
+          "malId": 48549,
+          "local": "posters/seed_dr_stone_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1236/138696l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Science Future (Season 4)",
+          "anilistId": 172019,
+          "malId": 57592,
+          "local": "posters/seed_dr_stone_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1541/146652l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_my_hero_academia": {
+      "title": "My Hero Academia",
+      "normTitle": "my hero academia",
+      "alias": "Boku no Hero Academia",
+      "category": "hindidub",
+      "anilistId": 21459,
+      "malId": 31964,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_my_hero_academia.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/10/78745l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 21459,
+          "malId": 31964,
+          "local": "posters/seed_my_hero_academia_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/78745l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 21856,
+          "malId": 33486,
+          "local": "posters/seed_my_hero_academia_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/12/85221l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Season 3",
+          "anilistId": 100166,
+          "malId": 36456,
+          "local": "posters/seed_my_hero_academia_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1319/92084l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Season 4",
+          "anilistId": 104276,
+          "malId": 38408,
+          "local": "posters/seed_my_hero_academia_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1411/103399l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 4,
+          "name": "Season 5",
+          "anilistId": 117193,
+          "malId": 41587,
+          "local": "posters/seed_my_hero_academia_s4.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1956/117757l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 5,
+          "name": "Season 6",
+          "anilistId": 139630,
+          "malId": 49918,
+          "local": "posters/seed_my_hero_academia_s5.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1400/132892l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 6,
+          "name": "Season 7",
+          "anilistId": 163139,
+          "malId": 54789,
+          "local": "posters/seed_my_hero_academia_s6.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1565/143202l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_hell_s_paradise": {
+      "title": "Hell's Paradise",
+      "normTitle": "hell s paradise",
+      "alias": "",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_hell_s_paradise.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1075/131925l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_hell_s_paradise.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1075/131925l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_naruto": {
+      "title": "Naruto",
+      "normTitle": "naruto",
+      "alias": "Naruto",
+      "category": "hindidub",
+      "anilistId": 20,
+      "malId": 20,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_naruto.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/13/17405l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Naruto (Original)",
+          "anilistId": 20,
+          "malId": 20,
+          "local": "posters/seed_naruto_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/13/17405l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Naruto Shippuden",
+          "anilistId": 1735,
+          "malId": 1735,
+          "local": "posters/seed_naruto_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1565/111305l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "The Last: Naruto the Movie",
+          "anilistId": 16870,
+          "malId": 16870,
+          "local": "posters/seed_naruto_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/67631l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Boruto",
+          "anilistId": 97938,
+          "malId": 34566,
+          "local": "posters/seed_naruto_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/9/84460l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_dragon_ball_z": {
+      "title": "Dragon Ball Z",
+      "normTitle": "dragon ball z",
+      "alias": "Dragon Ball Z",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_dragon_ball_z.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_dragon_ball_z.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_dragon_ball_super": {
+      "title": "Dragon Ball Super",
+      "normTitle": "dragon ball super",
+      "alias": "Dragon Ball Super",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_dragon_ball_super.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/7/74606l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_dragon_ball_super.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/7/74606l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_ranking_of_kings": {
+      "title": "Ranking of Kings",
+      "normTitle": "ranking of kings",
+      "alias": "Ousama Ranking",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_ranking_of_kings.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1347/117616l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_ranking_of_kings.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1347/117616l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_shangri_la_frontier": {
+      "title": "Shangri-La Frontier",
+      "normTitle": "shangri la frontier",
+      "alias": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_shangri_la_frontier.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_shangri_la_frontier.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_tower_of_god": {
+      "title": "Tower of God",
+      "normTitle": "tower of god",
+      "alias": "",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_tower_of_god.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1702/106229l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_tower_of_god.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1702/106229l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_darling_in_the_franxx": {
+      "title": "Darling in the FranXX",
+      "normTitle": "darling in the franxx",
+      "alias": "",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_darling_in_the_franxx.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1614/90408l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_darling_in_the_franxx.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1614/90408l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_tokyo_revengers": {
+      "title": "Tokyo Revengers",
+      "normTitle": "tokyo revengers",
+      "alias": "Tokyo Revengers",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_tokyo_revengers.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1839/122012l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_tokyo_revengers.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1839/122012l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_classroom_of_the_elite": {
+      "title": "Classroom of the Elite",
+      "normTitle": "classroom of the elite",
+      "alias": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_classroom_of_the_elite.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/5/86830l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_classroom_of_the_elite.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/5/86830l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_tomodachi_game": {
+      "title": "Tomodachi Game",
+      "normTitle": "tomodachi game",
+      "alias": "",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_tomodachi_game.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_tomodachi_game.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_wistoria_wand_and_sword": {
+      "title": "Wistoria: Wand and Sword",
+      "normTitle": "wistoria wand and sword",
+      "alias": "Tsue to Tsurugi no Wistoria",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_wistoria_wand_and_sword.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_wistoria_wand_and_sword.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_delicious_in_dungeon": {
+      "title": "Delicious in Dungeon",
+      "normTitle": "delicious in dungeon",
+      "alias": "Dungeon Meshi",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_delicious_in_dungeon.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1711/142478l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_delicious_in_dungeon.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1711/142478l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_zom_100_bucket_list_of_the_dead": {
+      "title": "Zom 100: Bucket List of the Dead",
+      "normTitle": "zom 100 bucket list of the dead",
+      "alias": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+      "category": "hindidub",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_zom_100_bucket_list_of_the_dead.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_zom_100_bucket_list_of_the_dead.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_frieren_beyond_journey_s_end": {
+      "title": "Frieren: Beyond Journey's End",
+      "normTitle": "frieren beyond journey s end",
+      "alias": "",
+      "category": "fantasy",
+      "anilistId": 154587,
+      "malId": 52991,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_frieren_beyond_journey_s_end.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 154587,
+          "malId": 52991,
+          "local": "posters/seed_frieren_beyond_journey_s_end_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 182255,
+          "malId": 59978,
+          "local": "posters/seed_frieren_beyond_journey_s_end_s1.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_re_zero": {
+      "title": "Re:Zero",
+      "normTitle": "re zero",
+      "alias": "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "category": "fantasy",
+      "anilistId": 21355,
+      "malId": 31240,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_re_zero.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/11/79410l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 21355,
+          "malId": 31240,
+          "local": "posters/seed_re_zero_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/11/79410l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Memory Snow & Frozen Bond",
+          "anilistId": 100049,
+          "malId": 36286,
+          "local": "posters/seed_re_zero_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1555/103960l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Season 2 Part 1 & 2",
+          "anilistId": 108632,
+          "malId": 39587,
+          "local": "posters/seed_re_zero_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1444/108005l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Season 3",
+          "anilistId": 163134,
+          "malId": 54857,
+          "local": "posters/seed_re_zero_s3.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_that_time_i_got_reincarnated_as_a_slime": {
+      "title": "That Time I Got Reincarnated as a Slime",
+      "normTitle": "that time i got reincarnated as a slime",
+      "alias": "Tensei shitara Slime Datta Ken",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_that_time_i_got_reincarnated_as_a_slime.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1694/93337l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_that_time_i_got_reincarnated_as_a_slime.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1694/93337l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mushoku_tensei": {
+      "title": "Mushoku Tensei",
+      "normTitle": "mushoku tensei",
+      "alias": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+      "category": "fantasy",
+      "anilistId": 108465,
+      "malId": 39535,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mushoku_tensei.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1530/117776l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1 Part 1",
+          "anilistId": 108465,
+          "malId": 39535,
+          "local": "posters/seed_mushoku_tensei_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1530/117776l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 1 Part 2",
+          "anilistId": 127720,
+          "malId": 45576,
+          "local": "posters/seed_mushoku_tensei_s1.webp",
+          "urls": [],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Season 2 Part 1",
+          "anilistId": 146065,
+          "malId": 51179,
+          "local": "posters/seed_mushoku_tensei_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1882/136466l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 3,
+          "name": "Season 2 Part 2",
+          "anilistId": 166873,
+          "malId": 55888,
+          "local": "posters/seed_mushoku_tensei_s3.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1470/141918l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_overlord": {
+      "title": "Overlord",
+      "normTitle": "overlord",
+      "alias": "Overlord",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_overlord.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/7/88019l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_overlord.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/7/88019l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_konosuba": {
+      "title": "KonoSuba",
+      "normTitle": "konosuba",
+      "alias": "Kono Subarashii Sekai ni Shukufuku wo",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_konosuba.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/8/77831l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_konosuba.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/8/77831l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_eminence_in_shadow": {
+      "title": "The Eminence in Shadow",
+      "normTitle": "the eminence in shadow",
+      "alias": "Kage no Jitsuryokusha ni Naritakute!",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_eminence_in_shadow.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1874/121869l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_eminence_in_shadow.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1874/121869l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_rising_of_the_shield_hero": {
+      "title": "The Rising of the Shield Hero",
+      "normTitle": "the rising of the shield hero",
+      "alias": "Tate no Yuusha no Nariagari",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_rising_of_the_shield_hero.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1490/101365l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_rising_of_the_shield_hero.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1490/101365l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_sword_art_online": {
+      "title": "Sword Art Online",
+      "normTitle": "sword art online",
+      "alias": "Sword Art Online",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_sword_art_online.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/11/39717l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_sword_art_online.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/11/39717l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_no_game_no_life": {
+      "title": "No Game No Life",
+      "normTitle": "no game no life",
+      "alias": "",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_no_game_no_life.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1074/111944l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_no_game_no_life.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1074/111944l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_tsukimichi_moonlit_fantasy": {
+      "title": "Tsukimichi: Moonlit Fantasy",
+      "normTitle": "tsukimichi moonlit fantasy",
+      "alias": "Tsuki ga Michibiku Isekai Douchuu",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_tsukimichi_moonlit_fantasy.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1945/113669l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_tsukimichi_moonlit_fantasy.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1945/113669l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_log_horizon": {
+      "title": "Log Horizon",
+      "normTitle": "log horizon",
+      "alias": "",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_log_horizon.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_log_horizon.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_made_in_abyss": {
+      "title": "Made in Abyss",
+      "normTitle": "made in abyss",
+      "alias": "",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_made_in_abyss.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/6/86733l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_made_in_abyss.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/6/86733l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_fairy_tail": {
+      "title": "Fairy Tail",
+      "normTitle": "fairy tail",
+      "alias": "Fairy Tail",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_fairy_tail.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/5/18179l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_fairy_tail.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/5/18179l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_seven_deadly_sins": {
+      "title": "The Seven Deadly Sins",
+      "normTitle": "the seven deadly sins",
+      "alias": "Nanatsu no Taizai",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_seven_deadly_sins.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/8/65409l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_seven_deadly_sins.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/8/65409l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_magi_the_labyrinth_of_magic": {
+      "title": "Magi: The Labyrinth of Magic",
+      "normTitle": "magi the labyrinth of magic",
+      "alias": "",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_magi_the_labyrinth_of_magic.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_magi_the_labyrinth_of_magic.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_saga_of_tanya_the_evil": {
+      "title": "Saga of Tanya the Evil",
+      "normTitle": "saga of tanya the evil",
+      "alias": "Youjo Senki",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_saga_of_tanya_the_evil.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_saga_of_tanya_the_evil.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_to_your_eternity": {
+      "title": "To Your Eternity",
+      "normTitle": "to your eternity",
+      "alias": "Fumetsu no Anata e",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_to_your_eternity.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1880/118484l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_to_your_eternity.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1880/118484l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_fate_zero": {
+      "title": "Fate/Zero",
+      "normTitle": "fate zero",
+      "alias": "",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_fate_zero.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1887/117644l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_fate_zero.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1887/117644l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_grimgar_ashes_and_illusions": {
+      "title": "Grimgar: Ashes and Illusions",
+      "normTitle": "grimgar ashes and illusions",
+      "alias": "Hai to Gensou no Grimgar",
+      "category": "fantasy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_grimgar_ashes_and_illusions.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_grimgar_ashes_and_illusions.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_link_click": {
+      "title": "Link Click",
+      "normTitle": "link click",
+      "alias": "Shiguang Dailiren",
+      "category": "donghua",
+      "anilistId": 126403,
+      "malId": 44074,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_link_click.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1135/114867l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 126403,
+          "malId": 44074,
+          "local": "posters/seed_link_click_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1135/114867l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 137022,
+          "malId": 49413,
+          "local": "posters/seed_link_click_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1642/136262l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Bridon Arc",
+          "anilistId": 169738,
+          "malId": 56752,
+          "local": "posters/seed_link_click_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1836/146782l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_battle_through_the_heavens": {
+      "title": "Battle Through the Heavens",
+      "normTitle": "battle through the heavens",
+      "alias": "Doupo Cangqiong",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_battle_through_the_heavens.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1084/122962l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_battle_through_the_heavens.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1084/122962l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_soul_land": {
+      "title": "Soul Land",
+      "normTitle": "soul land",
+      "alias": "Douluo Dalu",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_soul_land.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1222/91571l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_soul_land.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_fog_hill_of_five_elements": {
+      "title": "Fog Hill of Five Elements",
+      "normTitle": "fog hill of five elements",
+      "alias": "Wu Shan Wu Xing",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_fog_hill_of_five_elements.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1509/108733l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_fog_hill_of_five_elements.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_swallowed_star": {
+      "title": "Swallowed Star",
+      "normTitle": "swallowed star",
+      "alias": "Tunshi Xingkong",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_swallowed_star.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_swallowed_star.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_perfect_world": {
+      "title": "Perfect World",
+      "normTitle": "perfect world",
+      "alias": "Wanmei Shijie",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_perfect_world.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_perfect_world.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_renegade_immortal": {
+      "title": "Renegade Immortal",
+      "normTitle": "renegade immortal",
+      "alias": "Xian Ni",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_renegade_immortal.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_renegade_immortal.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_a_record_of_a_mortal_s_journey_to_immortality": {
+      "title": "A Record of a Mortal's Journey to Immortality",
+      "normTitle": "a record of a mortal s journey to immortality",
+      "alias": "Fanren Xiu Xian Chuan",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_a_record_of_a_mortal_s_journey_to_immortality.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_a_record_of_a_mortal_s_journey_to_immortality.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_throne_of_seal": {
+      "title": "Throne of Seal",
+      "normTitle": "throne of seal",
+      "alias": "Shen Yin Wangzuo",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_throne_of_seal.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_throne_of_seal.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_king_s_avatar": {
+      "title": "The King's Avatar",
+      "normTitle": "the king s avatar",
+      "alias": "Quanzhi Gaoshou",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_king_s_avatar.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_king_s_avatar.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mo_dao_zu_shi": {
+      "title": "Mo Dao Zu Shi",
+      "normTitle": "mo dao zu shi",
+      "alias": "Modao Zushi",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mo_dao_zu_shi.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mo_dao_zu_shi.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_heaven_official_s_blessing": {
+      "title": "Heaven Official's Blessing",
+      "normTitle": "heaven official s blessing",
+      "alias": "Tian Guan Ci Fu",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_heaven_official_s_blessing.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_heaven_official_s_blessing.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_scissor_seven": {
+      "title": "Scissor Seven",
+      "normTitle": "scissor seven",
+      "alias": "Cike Wu Liuqi",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_scissor_seven.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_scissor_seven.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_daily_life_of_the_immortal_king": {
+      "title": "The Daily Life of the Immortal King",
+      "normTitle": "the daily life of the immortal king",
+      "alias": "Xian Wang de Richang Shenghuo",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_daily_life_of_the_immortal_king.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_daily_life_of_the_immortal_king.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_jade_dynasty": {
+      "title": "Jade Dynasty",
+      "normTitle": "jade dynasty",
+      "alias": "Zhu Xian",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_jade_dynasty.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_jade_dynasty.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_martial_universe": {
+      "title": "Martial Universe",
+      "normTitle": "martial universe",
+      "alias": "Wu Dong Qian Kun",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_martial_universe.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_martial_universe.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_a_will_eternal": {
+      "title": "A Will Eternal",
+      "normTitle": "a will eternal",
+      "alias": "Yi Nian Yong Heng",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_a_will_eternal.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_a_will_eternal.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_to_be_hero_x": {
+      "title": "To Be Hero X",
+      "normTitle": "to be hero x",
+      "alias": "Tu Bian Yingxiong X",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_to_be_hero_x.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_to_be_hero_x.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_lord_of_the_mysteries": {
+      "title": "Lord of the Mysteries",
+      "normTitle": "lord of the mysteries",
+      "alias": "Guimi Zhi Zhu",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_lord_of_the_mysteries.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_lord_of_the_mysteries.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_spare_me_great_lord": {
+      "title": "Spare Me, Great Lord!",
+      "normTitle": "spare me great lord",
+      "alias": "Da Wang Rao Ming",
+      "category": "donghua",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_spare_me_great_lord.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_spare_me_great_lord.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_horimiya": {
+      "title": "Horimiya",
+      "normTitle": "horimiya",
+      "alias": "Horimiya",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_horimiya.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1695/111486l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_horimiya.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1695/111486l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_ranma_u00bd_2024": {
+      "title": "Ranma \u00bd (2024)",
+      "normTitle": "ranma 1 2 2024",
+      "alias": "Ranma 1/2",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_ranma_u00bd_2024.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1691/144314l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_ranma_u00bd_2024.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_kaguya_sama_love_is_war": {
+      "title": "Kaguya-sama: Love Is War",
+      "normTitle": "kaguya sama love is war",
+      "alias": "Kaguya-sama wa Kokurasetai",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_kaguya_sama_love_is_war.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1295/106551l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_kaguya_sama_love_is_war.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1295/106551l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_oshi_no_ko": {
+      "title": "Oshi no Ko",
+      "normTitle": "oshi no ko",
+      "alias": "Oshi no Ko",
+      "category": "romance",
+      "anilistId": 150672,
+      "malId": 52034,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_oshi_no_ko.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1812/134736l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 150672,
+          "malId": 52034,
+          "local": "posters/seed_oshi_no_ko_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1812/134736l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Season 2",
+          "anilistId": 166531,
+          "malId": 55791,
+          "local": "posters/seed_oshi_no_ko_s1.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1936/142843l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_your_lie_in_april": {
+      "title": "Your Lie in April",
+      "normTitle": "your lie in april",
+      "alias": "Shigatsu wa Kimi no Uso",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_your_lie_in_april.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/3/67177l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_your_lie_in_april.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/3/67177l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_my_dress_up_darling": {
+      "title": "My Dress-Up Darling",
+      "normTitle": "my dress up darling",
+      "alias": "Sono Bisque Doll wa Koi wo Suru",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_my_dress_up_darling.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_my_dress_up_darling.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_fruits_basket": {
+      "title": "Fruits Basket",
+      "normTitle": "fruits basket",
+      "alias": "Fruits Basket: 1st Season",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_fruits_basket.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_fruits_basket.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_toradora": {
+      "title": "Toradora!",
+      "normTitle": "toradora",
+      "alias": "",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_toradora.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/13/22128l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_toradora.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/13/22128l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_violet_evergarden": {
+      "title": "Violet Evergarden",
+      "normTitle": "violet evergarden",
+      "alias": "",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_violet_evergarden.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1795/95088l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_violet_evergarden.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1795/95088l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_clannad_after_story": {
+      "title": "Clannad: After Story",
+      "normTitle": "clannad after story",
+      "alias": "Clannad: After Story",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_clannad_after_story.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1299/110774l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_clannad_after_story.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1299/110774l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_blue_box": {
+      "title": "Blue Box",
+      "normTitle": "blue box",
+      "alias": "Ao no Hako",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_blue_box.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_blue_box.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_my_happy_marriage": {
+      "title": "My Happy Marriage",
+      "normTitle": "my happy marriage",
+      "alias": "Watashi no Shiawase na Kekkon",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_my_happy_marriage.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_my_happy_marriage.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_dangers_in_my_heart": {
+      "title": "The Dangers in My Heart",
+      "normTitle": "the dangers in my heart",
+      "alias": "Boku no Kokoro no Yabai Yatsu",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_dangers_in_my_heart.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_dangers_in_my_heart.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_rascal_does_not_dream_of_bunny_girl_senpai": {
+      "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "normTitle": "rascal does not dream of bunny girl senpai",
+      "alias": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_rascal_does_not_dream_of_bunny_girl_senpai.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1301/93586l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_rascal_does_not_dream_of_bunny_girl_senpai.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1301/93586l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_oregairu": {
+      "title": "Oregairu",
+      "normTitle": "oregairu",
+      "alias": "Yahari Ore no Seishun Love Come wa Machigatteiru",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_oregairu.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_oregairu.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_alya_sometimes_hides_her_feelings_in_russian": {
+      "title": "Alya Sometimes Hides Her Feelings in Russian",
+      "normTitle": "alya sometimes hides her feelings in russian",
+      "alias": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_alya_sometimes_hides_her_feelings_in_russian.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_alya_sometimes_hides_her_feelings_in_russian.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_angel_next_door_spoils_me_rotten": {
+      "title": "The Angel Next Door Spoils Me Rotten",
+      "normTitle": "the angel next door spoils me rotten",
+      "alias": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_angel_next_door_spoils_me_rotten.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_angel_next_door_spoils_me_rotten.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_kimi_ni_todoke": {
+      "title": "Kimi ni Todoke",
+      "normTitle": "kimi ni todoke",
+      "alias": "",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_kimi_ni_todoke.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_kimi_ni_todoke.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_yosuga_no_sora": {
+      "title": "Yosuga no Sora",
+      "normTitle": "yosuga no sora",
+      "alias": "",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_yosuga_no_sora.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_yosuga_no_sora.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_dandadan_first_love": {
+      "title": "Dandadan: First Love",
+      "normTitle": "dandadan first love",
+      "alias": "Dandadan",
+      "category": "romance",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_dandadan_first_love.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_dandadan_first_love.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_steins_gate": {
+      "title": "Steins;Gate",
+      "normTitle": "steins gate",
+      "alias": "Steins;Gate",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_steins_gate.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1935/127974l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_steins_gate.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1935/127974l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_death_note": {
+      "title": "Death Note",
+      "normTitle": "death note",
+      "alias": "Death Note",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_death_note.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1079/138100l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_death_note.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1079/138100l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_code_geass": {
+      "title": "Code Geass",
+      "normTitle": "code geass",
+      "alias": "Code Geass: Hangyaku no Lelouch",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_code_geass.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1032/135088l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_code_geass.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1032/135088l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_monster": {
+      "title": "Monster",
+      "normTitle": "monster",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_monster.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/10/18793l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_monster.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/18793l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_erased": {
+      "title": "Erased",
+      "normTitle": "erased",
+      "alias": "Boku dake ga Inai Machi",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_erased.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/10/77957l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_erased.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/77957l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_promised_neverland": {
+      "title": "The Promised Neverland",
+      "normTitle": "the promised neverland",
+      "alias": "Yakusoku no Neverland",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_promised_neverland.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1830/118780l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_promised_neverland.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1830/118780l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_summer_time_rendering": {
+      "title": "Summer Time Rendering",
+      "normTitle": "summer time rendering",
+      "alias": "Summertime Render",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_summer_time_rendering.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_summer_time_rendering.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_odd_taxi": {
+      "title": "Odd Taxi",
+      "normTitle": "odd taxi",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_odd_taxi.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_odd_taxi.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_hyouka": {
+      "title": "Hyouka",
+      "normTitle": "hyouka",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_hyouka.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/13/50521l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_hyouka.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/13/50521l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_moriarty_the_patriot": {
+      "title": "Moriarty the Patriot",
+      "normTitle": "moriarty the patriot",
+      "alias": "Yuukoku no Moriarty",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_moriarty_the_patriot.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_moriarty_the_patriot.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_terror_in_resonance": {
+      "title": "Terror in Resonance",
+      "normTitle": "terror in resonance",
+      "alias": "Zankyou no Terror",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_terror_in_resonance.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_terror_in_resonance.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_id_invaded": {
+      "title": "ID: Invaded",
+      "normTitle": "id invaded",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_id_invaded.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_id_invaded.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_detective_conan": {
+      "title": "Detective Conan",
+      "normTitle": "detective conan",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_detective_conan.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_detective_conan.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_pluto": {
+      "title": "Pluto",
+      "normTitle": "pluto",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_pluto.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_pluto.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_death_parade": {
+      "title": "Death Parade",
+      "normTitle": "death parade",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_death_parade.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/5/71553l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_death_parade.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/5/71553l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_babylon": {
+      "title": "Babylon",
+      "normTitle": "babylon",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_babylon.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_babylon.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_ron_kamonohashi_s_forbidden_deductions": {
+      "title": "Ron Kamonohashi's Forbidden Deductions",
+      "normTitle": "ron kamonohashi s forbidden deductions",
+      "alias": "Kamonohashi Ron no Kindan Suiri",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_ron_kamonohashi_s_forbidden_deductions.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_ron_kamonohashi_s_forbidden_deductions.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_baccano": {
+      "title": "Baccano!",
+      "normTitle": "baccano",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_baccano.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_baccano.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_durarara": {
+      "title": "Durarara!!",
+      "normTitle": "durarara",
+      "alias": "",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_durarara.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_durarara.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_undead_girl_murder_farce": {
+      "title": "Undead Girl Murder Farce",
+      "normTitle": "undead girl murder farce",
+      "alias": "Undead Girl Murder Farce",
+      "category": "mystery",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_undead_girl_murder_farce.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_undead_girl_murder_farce.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_blue_lock": {
+      "title": "Blue Lock",
+      "normTitle": "blue lock",
+      "alias": "Blue Lock",
+      "category": "sports",
+      "anilistId": 137822,
+      "malId": 49596,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_blue_lock.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1258/126929l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": 137822,
+          "malId": 49596,
+          "local": "posters/seed_blue_lock_s0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1258/126929l.jpg"
+          ],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 1,
+          "name": "Episode Nagi",
+          "anilistId": 163147,
+          "malId": 54866,
+          "local": "posters/seed_blue_lock_s1.webp",
+          "urls": [],
+          "sharedWithS1": false
+        },
+        {
+          "idx": 2,
+          "name": "Season 2: vs. U-20 Japan",
+          "anilistId": 163146,
+          "malId": 54865,
+          "local": "posters/seed_blue_lock_s2.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1918/143977l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_haikyu": {
+      "title": "Haikyu!!",
+      "normTitle": "haikyu",
+      "alias": "Haikyuu!!",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_haikyu.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/7/76014l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_haikyu.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/7/76014l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_kuroko_s_basketball": {
+      "title": "Kuroko's Basketball",
+      "normTitle": "kuroko s basketball",
+      "alias": "Kuroko no Basket",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_kuroko_s_basketball.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_kuroko_s_basketball.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_hajime_no_ippo": {
+      "title": "Hajime no Ippo",
+      "normTitle": "hajime no ippo",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_hajime_no_ippo.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/4/86334l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_hajime_no_ippo.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/4/86334l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_slam_dunk": {
+      "title": "Slam Dunk",
+      "normTitle": "slam dunk",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_slam_dunk.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/12/86890l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_slam_dunk.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/12/86890l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_aoashi": {
+      "title": "Aoashi",
+      "normTitle": "aoashi",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_aoashi.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_aoashi.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_run_with_the_wind": {
+      "title": "Run with the Wind",
+      "normTitle": "run with the wind",
+      "alias": "Kaze ga Tsuyoku Fuiteiru",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_run_with_the_wind.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_run_with_the_wind.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_ping_pong_the_animation": {
+      "title": "Ping Pong the Animation",
+      "normTitle": "ping pong the animation",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_ping_pong_the_animation.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_ping_pong_the_animation.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_megalo_box": {
+      "title": "Megalo Box",
+      "normTitle": "megalo box",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_megalo_box.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_megalo_box.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_sk8_the_infinity": {
+      "title": "SK8 the Infinity",
+      "normTitle": "sk8 the infinity",
+      "alias": "SK8 the Infinity",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_sk8_the_infinity.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1549/119195l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_sk8_the_infinity.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1549/119195l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_yuri_on_ice": {
+      "title": "Yuri!!! on Ice",
+      "normTitle": "yuri on ice",
+      "alias": "Yuri!!! on ICE",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_yuri_on_ice.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_yuri_on_ice.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_ace_of_diamond": {
+      "title": "Ace of Diamond",
+      "normTitle": "ace of diamond",
+      "alias": "Diamond no Ace",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_ace_of_diamond.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_ace_of_diamond.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_chihayafuru": {
+      "title": "Chihayafuru",
+      "normTitle": "chihayafuru",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_chihayafuru.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_chihayafuru.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_yowamushi_pedal": {
+      "title": "Yowamushi Pedal",
+      "normTitle": "yowamushi pedal",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_yowamushi_pedal.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_yowamushi_pedal.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_free_iwatobi_swim_club": {
+      "title": "Free! Iwatobi Swim Club",
+      "normTitle": "free iwatobi swim club",
+      "alias": "Free!",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_free_iwatobi_swim_club.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_free_iwatobi_swim_club.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_captain_tsubasa": {
+      "title": "Captain Tsubasa",
+      "normTitle": "captain tsubasa",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_captain_tsubasa.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_captain_tsubasa.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_baki": {
+      "title": "Baki",
+      "normTitle": "baki",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_baki.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_baki.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_kengan_ashura": {
+      "title": "Kengan Ashura",
+      "normTitle": "kengan ashura",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_kengan_ashura.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_kengan_ashura.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_initial_d": {
+      "title": "Initial D",
+      "normTitle": "initial d",
+      "alias": "",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_initial_d.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_initial_d.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_oblivion_battery": {
+      "title": "Oblivion Battery",
+      "normTitle": "oblivion battery",
+      "alias": "Boukyaku Battery",
+      "category": "sports",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_oblivion_battery.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_oblivion_battery.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_one_punch_man": {
+      "title": "One Punch Man",
+      "normTitle": "one punch man",
+      "alias": "One Punch Man",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_one_punch_man.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/12/76049l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_one_punch_man.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/12/76049l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mob_psycho_100": {
+      "title": "Mob Psycho 100",
+      "normTitle": "mob psycho 100",
+      "alias": "Mob Psycho 100",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mob_psycho_100.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/8/80356l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mob_psycho_100.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/8/80356l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mashle_magic_and_muscles": {
+      "title": "Mashle: Magic and Muscles",
+      "normTitle": "mashle magic and muscles",
+      "alias": "Mashle",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mashle_magic_and_muscles.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1218/135107l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mashle_magic_and_muscles.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1218/135107l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_gintama": {
+      "title": "Gintama",
+      "normTitle": "gintama",
+      "alias": "Gintama",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_gintama.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/10/73274l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_gintama.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/73274l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_disastrous_life_of_saiki_k": {
+      "title": "The Disastrous Life of Saiki K.",
+      "normTitle": "the disastrous life of saiki k",
+      "alias": "Saiki Kusuo no Psi-nan",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_disastrous_life_of_saiki_k.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_disastrous_life_of_saiki_k.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_grand_blue_dreaming": {
+      "title": "Grand Blue Dreaming",
+      "normTitle": "grand blue dreaming",
+      "alias": "Grand Blue",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_grand_blue_dreaming.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_grand_blue_dreaming.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_nichijou": {
+      "title": "Nichijou",
+      "normTitle": "nichijou",
+      "alias": "",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_nichijou.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_nichijou.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_bocchi_the_rock": {
+      "title": "Bocchi the Rock!",
+      "normTitle": "bocchi the rock",
+      "alias": "Bocchi the Rock!",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_bocchi_the_rock.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1448/127956l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_bocchi_the_rock.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1448/127956l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_daily_lives_of_high_school_boys": {
+      "title": "Daily Lives of High School Boys",
+      "normTitle": "daily lives of high school boys",
+      "alias": "Danshi Koukousei no Nichijou",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_daily_lives_of_high_school_boys.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_daily_lives_of_high_school_boys.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_asobi_asobase": {
+      "title": "Asobi Asobase",
+      "normTitle": "asobi asobase",
+      "alias": "",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_asobi_asobase.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_asobi_asobase.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_way_of_the_househusband": {
+      "title": "The Way of the Househusband",
+      "normTitle": "the way of the househusband",
+      "alias": "Gokushufudou",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_way_of_the_househusband.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_way_of_the_househusband.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_buddy_daddies": {
+      "title": "Buddy Daddies",
+      "normTitle": "buddy daddies",
+      "alias": "",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_buddy_daddies.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_buddy_daddies.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_hinamatsuri": {
+      "title": "Hinamatsuri",
+      "normTitle": "hinamatsuri",
+      "alias": "",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_hinamatsuri.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_hinamatsuri.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_haven_t_you_heard_i_m_sakamoto": {
+      "title": "Haven't You Heard? I'm Sakamoto",
+      "normTitle": "haven t you heard i m sakamoto",
+      "alias": "Sakamoto desu ga?",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_haven_t_you_heard_i_m_sakamoto.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_haven_t_you_heard_i_m_sakamoto.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_devil_is_a_part_timer": {
+      "title": "The Devil Is a Part-Timer!",
+      "normTitle": "the devil is a part timer",
+      "alias": "Hataraku Maou-sama!",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_devil_is_a_part_timer.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_devil_is_a_part_timer.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_great_teacher_onizuka": {
+      "title": "Great Teacher Onizuka",
+      "normTitle": "great teacher onizuka",
+      "alias": "GTO",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_great_teacher_onizuka.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_great_teacher_onizuka.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_komi_can_t_communicate": {
+      "title": "Komi Can't Communicate",
+      "normTitle": "komi can t communicate",
+      "alias": "Komi-san wa, Comyushou desu.",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_komi_can_t_communicate.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_komi_can_t_communicate.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_barakamon": {
+      "title": "Barakamon",
+      "normTitle": "barakamon",
+      "alias": "",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_barakamon.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_barakamon.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_prison_school": {
+      "title": "Prison School",
+      "normTitle": "prison school",
+      "alias": "Kangoku Gakuen",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_prison_school.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_prison_school.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_uncle_from_another_world": {
+      "title": "Uncle from Another World",
+      "normTitle": "uncle from another world",
+      "alias": "Isekai Ojisan",
+      "category": "comedy",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_uncle_from_another_world.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_uncle_from_another_world.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_cyberpunk_edgerunners": {
+      "title": "Cyberpunk: Edgerunners",
+      "normTitle": "cyberpunk edgerunners",
+      "alias": "Cyberpunk: Edgerunners",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_cyberpunk_edgerunners.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1818/126435l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_cyberpunk_edgerunners.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1818/126435l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_cowboy_bebop": {
+      "title": "Cowboy Bebop",
+      "normTitle": "cowboy bebop",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_cowboy_bebop.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/4/19644l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_cowboy_bebop.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/4/19644l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_86_eighty_six": {
+      "title": "86 Eighty-Six",
+      "normTitle": "86 eighty six",
+      "alias": "86: Eighty-Six",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_86_eighty_six.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1987/117507l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_86_eighty_six.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1987/117507l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_psycho_pass": {
+      "title": "Psycho-Pass",
+      "normTitle": "psycho pass",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_psycho_pass.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/5/43399l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_psycho_pass.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/5/43399l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_neon_genesis_evangelion": {
+      "title": "Neon Genesis Evangelion",
+      "normTitle": "neon genesis evangelion",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_neon_genesis_evangelion.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1314/108941l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_neon_genesis_evangelion.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1314/108941l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_gurren_lagann": {
+      "title": "Gurren Lagann",
+      "normTitle": "gurren lagann",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_gurren_lagann.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/4/5123l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_gurren_lagann.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/4/5123l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_ghost_in_the_shell_stand_alone_complex": {
+      "title": "Ghost in the Shell: Stand Alone Complex",
+      "normTitle": "ghost in the shell stand alone complex",
+      "alias": "Koukaku Kidoutai: Stand Alone Complex",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_ghost_in_the_shell_stand_alone_complex.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_ghost_in_the_shell_stand_alone_complex.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_vivy_fluorite_eye_s_song": {
+      "title": "Vivy: Fluorite Eye's Song",
+      "normTitle": "vivy fluorite eye s song",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_vivy_fluorite_eye_s_song.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_vivy_fluorite_eye_s_song.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_trigun_stampede": {
+      "title": "Trigun Stampede",
+      "normTitle": "trigun stampede",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_trigun_stampede.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_trigun_stampede.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_heavenly_delusion": {
+      "title": "Heavenly Delusion",
+      "normTitle": "heavenly delusion",
+      "alias": "Tengoku Daimakyou",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_heavenly_delusion.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_heavenly_delusion.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_akudama_drive": {
+      "title": "Akudama Drive",
+      "normTitle": "akudama drive",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_akudama_drive.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_akudama_drive.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mobile_suit_gundam_the_witch_from_mercury": {
+      "title": "Mobile Suit Gundam: The Witch from Mercury",
+      "normTitle": "mobile suit gundam the witch from mercury",
+      "alias": "Kidou Senshi Gundam: Suisei no Majo",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mobile_suit_gundam_the_witch_from_mercury.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mobile_suit_gundam_the_witch_from_mercury.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mobile_suit_gundam_iron_blooded_orphans": {
+      "title": "Mobile Suit Gundam: Iron-Blooded Orphans",
+      "normTitle": "mobile suit gundam iron blooded orphans",
+      "alias": "Kidou Senshi Gundam: Tekketsu no Orphans",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mobile_suit_gundam_iron_blooded_orphans.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mobile_suit_gundam_iron_blooded_orphans.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_ergo_proxy": {
+      "title": "Ergo Proxy",
+      "normTitle": "ergo proxy",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_ergo_proxy.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_ergo_proxy.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_serial_experiments_lain": {
+      "title": "Serial Experiments Lain",
+      "normTitle": "serial experiments lain",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_serial_experiments_lain.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_serial_experiments_lain.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_astra_lost_in_space": {
+      "title": "Astra Lost in Space",
+      "normTitle": "astra lost in space",
+      "alias": "Kanata no Astra",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_astra_lost_in_space.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_astra_lost_in_space.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_world_trigger": {
+      "title": "World Trigger",
+      "normTitle": "world trigger",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_world_trigger.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_world_trigger.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_synduality_noir": {
+      "title": "Synduality: Noir",
+      "normTitle": "synduality noir",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_synduality_noir.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_synduality_noir.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_planetes": {
+      "title": "Planetes",
+      "normTitle": "planetes",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_planetes.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_planetes.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_lazarus": {
+      "title": "Lazarus",
+      "normTitle": "lazarus",
+      "alias": "",
+      "category": "scifi",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_lazarus.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_lazarus.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_another": {
+      "title": "Another",
+      "normTitle": "another",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_another.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/4/75509l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_another.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/4/75509l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_parasyte_the_maxim": {
+      "title": "Parasyte: The Maxim",
+      "normTitle": "parasyte the maxim",
+      "alias": "Kiseijuu: Sei no Kakuritsu",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_parasyte_the_maxim.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/3/73178l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_parasyte_the_maxim.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/3/73178l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_tokyo_ghoul": {
+      "title": "Tokyo Ghoul",
+      "normTitle": "tokyo ghoul",
+      "alias": "Tokyo Ghoul",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_tokyo_ghoul.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_tokyo_ghoul.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_berserk": {
+      "title": "Berserk",
+      "normTitle": "berserk",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_berserk.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_berserk.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_hellsing_ultimate": {
+      "title": "Hellsing Ultimate",
+      "normTitle": "hellsing ultimate",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_hellsing_ultimate.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/6/7333l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_hellsing_ultimate.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/6/7333l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_devilman_crybaby": {
+      "title": "Devilman Crybaby",
+      "normTitle": "devilman crybaby",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_devilman_crybaby.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_devilman_crybaby.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_claymore": {
+      "title": "Claymore",
+      "normTitle": "claymore",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_claymore.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_claymore.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_shiki": {
+      "title": "Shiki",
+      "normTitle": "shiki",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_shiki.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_shiki.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_higurashi_when_they_cry": {
+      "title": "Higurashi: When They Cry",
+      "normTitle": "higurashi when they cry",
+      "alias": "Higurashi no Naku Koro ni",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_higurashi_when_they_cry.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_higurashi_when_they_cry.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mieruko_chan": {
+      "title": "Mieruko-chan",
+      "normTitle": "mieruko chan",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mieruko_chan.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mieruko_chan.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_dark_gathering": {
+      "title": "Dark Gathering",
+      "normTitle": "dark gathering",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_dark_gathering.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_dark_gathering.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_junji_ito_maniac": {
+      "title": "Junji Ito Maniac",
+      "normTitle": "junji ito maniac",
+      "alias": "Itou Junji: Maniac",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_junji_ito_maniac.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_junji_ito_maniac.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_uzumaki": {
+      "title": "Uzumaki",
+      "normTitle": "uzumaki",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_uzumaki.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_uzumaki.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_highschool_of_the_dead": {
+      "title": "Highschool of the Dead",
+      "normTitle": "highschool of the dead",
+      "alias": "Gakuen Mokushiroku: Highschool of the Dead",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_highschool_of_the_dead.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_highschool_of_the_dead.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_kabaneri_of_the_iron_fortress": {
+      "title": "Kabaneri of the Iron Fortress",
+      "normTitle": "kabaneri of the iron fortress",
+      "alias": "Koutetsujou no Kabaneri",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#059669",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_kabaneri_of_the_iron_fortress.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_kabaneri_of_the_iron_fortress.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_toilet_bound_hanako_kun": {
+      "title": "Toilet-Bound Hanako-kun",
+      "normTitle": "toilet bound hanako kun",
+      "alias": "Jibaku Shounen Hanako-kun",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_toilet_bound_hanako_kun.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_toilet_bound_hanako_kun.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_noragami": {
+      "title": "Noragami",
+      "normTitle": "noragami",
+      "alias": "",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_noragami.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1886/128266l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_noragami.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1886/128266l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_blue_exorcist": {
+      "title": "Blue Exorcist",
+      "normTitle": "blue exorcist",
+      "alias": "Ao no Exorcist",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_blue_exorcist.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/10/75195l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_blue_exorcist.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/10/75195l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mushishi": {
+      "title": "Mushishi",
+      "normTitle": "mushishi",
+      "alias": "Mushishi",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#2563eb",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mushishi.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/2/73862l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mushishi.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/2/73862l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_mononoke": {
+      "title": "Mononoke",
+      "normTitle": "mononoke",
+      "alias": "Mononoke",
+      "category": "horror",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_mononoke.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_mononoke.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_your_name": {
+      "title": "Your Name",
+      "normTitle": "your name",
+      "alias": "Kimi no Na wa.",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_your_name.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/5/87048l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_your_name.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/5/87048l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_suzume": {
+      "title": "Suzume",
+      "normTitle": "suzume",
+      "alias": "Suzume no Tojimari",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_suzume.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1598/128450l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_suzume.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1598/128450l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_boy_and_the_heron": {
+      "title": "The Boy and the Heron",
+      "normTitle": "the boy and the heron",
+      "alias": "",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_boy_and_the_heron.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1500/139931l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_boy_and_the_heron.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1500/139931l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_a_silent_voice": {
+      "title": "A Silent Voice",
+      "normTitle": "a silent voice",
+      "alias": "Koe no Katachi",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_a_silent_voice.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1122/96435l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_a_silent_voice.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1122/96435l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_spirited_away": {
+      "title": "Spirited Away",
+      "normTitle": "spirited away",
+      "alias": "Sen to Chihiro no Kamikakushi",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#e11d48",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_spirited_away.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/6/79597l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_spirited_away.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/6/79597l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_weathering_with_you": {
+      "title": "Weathering With You",
+      "normTitle": "weathering with you",
+      "alias": "Tenki no Ko",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_weathering_with_you.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1880/101146l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_weathering_with_you.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1880/101146l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_jujutsu_kaisen_0": {
+      "title": "Jujutsu Kaisen 0",
+      "normTitle": "jujutsu kaisen 0",
+      "alias": "Gekijouban Jujutsu Kaisen 0",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_jujutsu_kaisen_0.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1121/119044l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_jujutsu_kaisen_0.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1121/119044l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_demon_slayer_mugen_train": {
+      "title": "Demon Slayer: Mugen Train",
+      "normTitle": "demon slayer mugen train",
+      "alias": "Kimetsu no Yaiba Movie: Mugen Ressha-hen",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_demon_slayer_mugen_train.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1704/106947l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_demon_slayer_mugen_train.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1704/106947l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_howl_s_moving_castle": {
+      "title": "Howl's Moving Castle",
+      "normTitle": "howl s moving castle",
+      "alias": "Howl no Ugoku Shiro",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_howl_s_moving_castle.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_howl_s_moving_castle.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_princess_mononoke": {
+      "title": "Princess Mononoke",
+      "normTitle": "princess mononoke",
+      "alias": "Mononoke-hime",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_princess_mononoke.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/7/75919l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_princess_mononoke.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/7/75919l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_grave_of_the_fireflies": {
+      "title": "Grave of the Fireflies",
+      "normTitle": "grave of the fireflies",
+      "alias": "Hotaru no Haka",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_grave_of_the_fireflies.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_grave_of_the_fireflies.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_i_want_to_eat_your_pancreas": {
+      "title": "I Want to Eat Your Pancreas",
+      "normTitle": "i want to eat your pancreas",
+      "alias": "Kimi no Suizou wo Tabetai",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#0891b2",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_i_want_to_eat_your_pancreas.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1768/93291l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_i_want_to_eat_your_pancreas.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1768/93291l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_5_centimeters_per_second": {
+      "title": "5 Centimeters per Second",
+      "normTitle": "5 centimeters per second",
+      "alias": "Byousoku 5 Centimeter",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_5_centimeters_per_second.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_5_centimeters_per_second.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_the_garden_of_words": {
+      "title": "The Garden of Words",
+      "normTitle": "the garden of words",
+      "alias": "Kotonoha no Niwa",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_the_garden_of_words.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_the_garden_of_words.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_akira": {
+      "title": "Akira",
+      "normTitle": "akira",
+      "alias": "",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_akira.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1408/114012l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_akira.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1408/114012l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_perfect_blue": {
+      "title": "Perfect Blue",
+      "normTitle": "perfect blue",
+      "alias": "",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#db2777",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_perfect_blue.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/1254/134212l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_perfect_blue.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/1254/134212l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_paprika": {
+      "title": "Paprika",
+      "normTitle": "paprika",
+      "alias": "",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#4f46e5",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_paprika.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_paprika.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_wolf_children": {
+      "title": "Wolf Children",
+      "normTitle": "wolf children",
+      "alias": "Ookami Kodomo no Ame to Yuki",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#d97706",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_wolf_children.webp",
+        "urls": [
+          "https://cdn.myanimelist.net/images/anime/9/35721l.jpg"
+        ],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_wolf_children.webp",
+          "urls": [
+            "https://cdn.myanimelist.net/images/anime/9/35721l.jpg"
+          ],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_josee_the_tiger_and_the_fish": {
+      "title": "Josee, the Tiger and the Fish",
+      "normTitle": "josee the tiger and the fish",
+      "alias": "Josee to Tora to Sakana-tachi",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_josee_the_tiger_and_the_fish.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_josee_the_tiger_and_the_fish.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    },
+    "seed_look_back": {
+      "title": "Look Back",
+      "normTitle": "look back",
+      "alias": "Look Back",
+      "category": "movies",
+      "anilistId": null,
+      "malId": null,
+      "color": "#7c3aed",
+      "needsBuild": true,
+      "poster": {
+        "local": "posters/seed_look_back.webp",
+        "urls": [],
+        "w": 460,
+        "h": 650,
+        "sha1": null,
+        "lqip": null
+      },
+      "seasons": [
+        {
+          "idx": 0,
+          "name": "Season 1",
+          "anilistId": null,
+          "malId": null,
+          "local": "posters/seed_look_back.webp",
+          "urls": [],
+          "sharedWithS1": false
+        }
+      ]
+    }
+  }
+}

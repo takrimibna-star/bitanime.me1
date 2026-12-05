@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="my_images" path="." />
+    <external-files-path name="external_files" path="." />
+    <files-path name="internal_files" path="." />
+    <files-path name="ota_updates" path="ota_updates/" />
+    <cache-path name="shared_videos" path="shared_videos/" />
+    <cache-path name="cache_root" path="." />
+</paths>

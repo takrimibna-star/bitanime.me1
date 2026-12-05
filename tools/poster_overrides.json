@@ -1,0 +1,1049 @@
+{
+  "_instructions": "Edit any entry with exact anilistId / malId / preferredUrl (or set rejectUrls: [...] to reject a teaser logo), then run `node tools/build-posters.mjs`.",
+  "overrides": {
+    "Gachiakuta": {
+      "status": "TODO",
+      "normTitle": "gachiakuta",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Shangri-La Frontier": {
+      "status": "TODO",
+      "normTitle": "shangri la frontier",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Removed duplicate URL from v121; run build script to bind official Shangri-La Frontier poster + IDs."
+    },
+    "Tomodachi Game": {
+      "status": "TODO",
+      "normTitle": "tomodachi game",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Wistoria: Wand and Sword": {
+      "status": "TODO",
+      "normTitle": "wistoria wand and sword",
+      "alias": "Tsue to Tsurugi no Wistoria",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Zom 100: Bucket List of the Dead": {
+      "status": "TODO",
+      "normTitle": "zom 100 bucket list of the dead",
+      "alias": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Log Horizon": {
+      "status": "TODO",
+      "normTitle": "log horizon",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Magi: The Labyrinth of Magic": {
+      "status": "TODO",
+      "normTitle": "magi the labyrinth of magic",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Saga of Tanya the Evil": {
+      "status": "TODO",
+      "normTitle": "saga of tanya the evil",
+      "alias": "Youjo Senki",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Grimgar: Ashes and Illusions": {
+      "status": "TODO",
+      "normTitle": "grimgar ashes and illusions",
+      "alias": "Hai to Gensou no Grimgar",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Priority title from video (Romaji: Hai to Gensou no Grimgar)."
+    },
+    "Soul Land": {
+      "status": "TODO",
+      "normTitle": "soul land",
+      "alias": "Douluo Dalu",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Removed 404 MAL URL from v121; Pinyin alias Douluo Dalu ready for build script."
+    },
+    "Fog Hill of Five Elements": {
+      "status": "TODO",
+      "normTitle": "fog hill of five elements",
+      "alias": "Wu Shan Wu Xing",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Removed 404 MAL URL from v121; Pinyin alias Wu Shan Wu Xing ready for build script."
+    },
+    "Swallowed Star": {
+      "status": "TODO",
+      "normTitle": "swallowed star",
+      "alias": "Tunshi Xingkong",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Perfect World": {
+      "status": "TODO",
+      "normTitle": "perfect world",
+      "alias": "Wanmei Shijie",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Renegade Immortal": {
+      "status": "TODO",
+      "normTitle": "renegade immortal",
+      "alias": "Xian Ni",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "A Record of a Mortal's Journey to Immortality": {
+      "status": "TODO",
+      "normTitle": "a record of a mortal s journey to immortality",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Throne of Seal": {
+      "status": "TODO",
+      "normTitle": "throne of seal",
+      "alias": "Shen Yin Wangzuo",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The King's Avatar": {
+      "status": "TODO",
+      "normTitle": "the king s avatar",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Mo Dao Zu Shi": {
+      "status": "TODO",
+      "normTitle": "mo dao zu shi",
+      "alias": "Modao Zushi",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Heaven Official's Blessing": {
+      "status": "TODO",
+      "normTitle": "heaven official s blessing",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Scissor Seven": {
+      "status": "TODO",
+      "normTitle": "scissor seven",
+      "alias": "Cike Wu Liuqi",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The Daily Life of the Immortal King": {
+      "status": "TODO",
+      "normTitle": "the daily life of the immortal king",
+      "alias": "Xian Wang de Richang Shenghuo",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Jade Dynasty": {
+      "status": "TODO",
+      "normTitle": "jade dynasty",
+      "alias": "Zhu Xian",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Martial Universe": {
+      "status": "TODO",
+      "normTitle": "martial universe",
+      "alias": "Wu Dong Qian Kun",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "A Will Eternal": {
+      "status": "TODO",
+      "normTitle": "a will eternal",
+      "alias": "Yi Nian Yong Heng",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "To Be Hero X": {
+      "status": "TODO",
+      "normTitle": "to be hero x",
+      "alias": "Tu Bian Yingxiong X",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Lord of the Mysteries": {
+      "status": "TODO",
+      "normTitle": "lord of the mysteries",
+      "alias": "Guimi Zhi Zhu",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Spare Me, Great Lord!": {
+      "status": "TODO",
+      "normTitle": "spare me great lord",
+      "alias": "Da Wang Rao Ming",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Ranma \\u00bd (2024)": {
+      "status": "TODO",
+      "normTitle": "ranma u00bd 2024",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Fruits Basket": {
+      "status": "TODO",
+      "normTitle": "fruits basket",
+      "alias": "Fruits Basket: 1st Season",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Blue Box": {
+      "status": "TODO",
+      "normTitle": "blue box",
+      "alias": "Ao no Hako",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "My Happy Marriage": {
+      "status": "TODO",
+      "normTitle": "my happy marriage",
+      "alias": "Watashi no Shiawase na Kekkon",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The Dangers in My Heart": {
+      "status": "TODO",
+      "normTitle": "the dangers in my heart",
+      "alias": "Boku no Kokoro no Yabai Yatsu",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Oregairu": {
+      "status": "TODO",
+      "normTitle": "oregairu",
+      "alias": "Yahari Ore no Seishun Love Come wa Machigatteiru",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Alya Sometimes Hides Her Feelings in Russian": {
+      "status": "TODO",
+      "normTitle": "alya sometimes hides her feelings in russian",
+      "alias": "Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The Angel Next Door Spoils Me Rotten": {
+      "status": "TODO",
+      "normTitle": "the angel next door spoils me rotten",
+      "alias": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Kimi ni Todoke": {
+      "status": "TODO",
+      "normTitle": "kimi ni todoke",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Yosuga no Sora": {
+      "status": "TODO",
+      "normTitle": "yosuga no sora",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Dandadan: First Love": {
+      "status": "TODO",
+      "normTitle": "dandadan first love",
+      "alias": "Dandadan",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Summer Time Rendering": {
+      "status": "TODO",
+      "normTitle": "summer time rendering",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Odd Taxi": {
+      "status": "TODO",
+      "normTitle": "odd taxi",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Moriarty the Patriot": {
+      "status": "TODO",
+      "normTitle": "moriarty the patriot",
+      "alias": "Yuukoku no Moriarty",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Terror in Resonance": {
+      "status": "TODO",
+      "normTitle": "terror in resonance",
+      "alias": "Zankyou no Terror",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "ID: Invaded": {
+      "status": "TODO",
+      "normTitle": "id invaded",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Detective Conan": {
+      "status": "TODO",
+      "normTitle": "detective conan",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Pluto": {
+      "status": "TODO",
+      "normTitle": "pluto",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Babylon": {
+      "status": "TODO",
+      "normTitle": "babylon",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Ron Kamonohashi's Forbidden Deductions": {
+      "status": "TODO",
+      "normTitle": "ron kamonohashi s forbidden deductions",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Baccano!": {
+      "status": "TODO",
+      "normTitle": "baccano",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Durarara!!": {
+      "status": "TODO",
+      "normTitle": "durarara",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Undead Girl Murder Farce": {
+      "status": "TODO",
+      "normTitle": "undead girl murder farce",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Kuroko's Basketball": {
+      "status": "TODO",
+      "normTitle": "kuroko s basketball",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Aoashi": {
+      "status": "TODO",
+      "normTitle": "aoashi",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Run with the Wind": {
+      "status": "TODO",
+      "normTitle": "run with the wind",
+      "alias": "Kaze ga Tsuyoku Fuiteiru",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Ping Pong the Animation": {
+      "status": "TODO",
+      "normTitle": "ping pong the animation",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Megalo Box": {
+      "status": "TODO",
+      "normTitle": "megalo box",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Yuri!!! on Ice": {
+      "status": "TODO",
+      "normTitle": "yuri on ice",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Ace of Diamond": {
+      "status": "TODO",
+      "normTitle": "ace of diamond",
+      "alias": "Diamond no Ace",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Chihayafuru": {
+      "status": "TODO",
+      "normTitle": "chihayafuru",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Yowamushi Pedal": {
+      "status": "TODO",
+      "normTitle": "yowamushi pedal",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Free! Iwatobi Swim Club": {
+      "status": "TODO",
+      "normTitle": "free iwatobi swim club",
+      "alias": "Free!",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Captain Tsubasa": {
+      "status": "TODO",
+      "normTitle": "captain tsubasa",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Baki": {
+      "status": "TODO",
+      "normTitle": "baki",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Kengan Ashura": {
+      "status": "TODO",
+      "normTitle": "kengan ashura",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Initial D": {
+      "status": "TODO",
+      "normTitle": "initial d",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Oblivion Battery": {
+      "status": "TODO",
+      "normTitle": "oblivion battery",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The Disastrous Life of Saiki K.": {
+      "status": "TODO",
+      "normTitle": "the disastrous life of saiki k",
+      "alias": "Saiki Kusuo no Psi-nan",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Grand Blue Dreaming": {
+      "status": "TODO",
+      "normTitle": "grand blue dreaming",
+      "alias": "Grand Blue",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Nichijou": {
+      "status": "TODO",
+      "normTitle": "nichijou",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Daily Lives of High School Boys": {
+      "status": "TODO",
+      "normTitle": "daily lives of high school boys",
+      "alias": "Danshi Koukousei no Nichijou",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Asobi Asobase": {
+      "status": "TODO",
+      "normTitle": "asobi asobase",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The Way of the Househusband": {
+      "status": "TODO",
+      "normTitle": "the way of the househusband",
+      "alias": "Gokushufudou",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Buddy Daddies": {
+      "status": "TODO",
+      "normTitle": "buddy daddies",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Hinamatsuri": {
+      "status": "TODO",
+      "normTitle": "hinamatsuri",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Haven't You Heard? I'm Sakamoto": {
+      "status": "TODO",
+      "normTitle": "haven t you heard i m sakamoto",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The Devil Is a Part-Timer!": {
+      "status": "TODO",
+      "normTitle": "the devil is a part timer",
+      "alias": "Hataraku Maou-sama!",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Great Teacher Onizuka": {
+      "status": "TODO",
+      "normTitle": "great teacher onizuka",
+      "alias": "GTO",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Komi Can't Communicate": {
+      "status": "TODO",
+      "normTitle": "komi can t communicate",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Barakamon": {
+      "status": "TODO",
+      "normTitle": "barakamon",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Prison School": {
+      "status": "TODO",
+      "normTitle": "prison school",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Uncle from Another World": {
+      "status": "TODO",
+      "normTitle": "uncle from another world",
+      "alias": "Isekai Ojisan",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Ghost in the Shell: Stand Alone Complex": {
+      "status": "TODO",
+      "normTitle": "ghost in the shell stand alone complex",
+      "alias": "Koukaku Kidoutai: Stand Alone Complex",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Vivy: Fluorite Eye's Song": {
+      "status": "TODO",
+      "normTitle": "vivy fluorite eye s song",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Trigun Stampede": {
+      "status": "TODO",
+      "normTitle": "trigun stampede",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Heavenly Delusion": {
+      "status": "TODO",
+      "normTitle": "heavenly delusion",
+      "alias": "Tengoku Daimakyou",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Akudama Drive": {
+      "status": "TODO",
+      "normTitle": "akudama drive",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Mobile Suit Gundam: The Witch from Mercury": {
+      "status": "TODO",
+      "normTitle": "mobile suit gundam the witch from mercury",
+      "alias": "Kidou Senshi Gundam: Suisei no Majo",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Mobile Suit Gundam: Iron-Blooded Orphans": {
+      "status": "TODO",
+      "normTitle": "mobile suit gundam iron blooded orphans",
+      "alias": "Kidou Senshi Gundam: Tekketsu no Orphans",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Ergo Proxy": {
+      "status": "TODO",
+      "normTitle": "ergo proxy",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Serial Experiments Lain": {
+      "status": "TODO",
+      "normTitle": "serial experiments lain",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Astra Lost in Space": {
+      "status": "TODO",
+      "normTitle": "astra lost in space",
+      "alias": "Kanata no Astra",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "World Trigger": {
+      "status": "TODO",
+      "normTitle": "world trigger",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Synduality: Noir": {
+      "status": "TODO",
+      "normTitle": "synduality noir",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Planetes": {
+      "status": "TODO",
+      "normTitle": "planetes",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Lazarus": {
+      "status": "TODO",
+      "normTitle": "lazarus",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Devilman Crybaby": {
+      "status": "TODO",
+      "normTitle": "devilman crybaby",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Claymore": {
+      "status": "TODO",
+      "normTitle": "claymore",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Shiki": {
+      "status": "TODO",
+      "normTitle": "shiki",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Higurashi: When They Cry": {
+      "status": "TODO",
+      "normTitle": "higurashi when they cry",
+      "alias": "Higurashi no Naku Koro ni",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Mieruko-chan": {
+      "status": "TODO",
+      "normTitle": "mieruko chan",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Dark Gathering": {
+      "status": "TODO",
+      "normTitle": "dark gathering",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Junji Ito Maniac": {
+      "status": "TODO",
+      "normTitle": "junji ito maniac",
+      "alias": "Itou Junji: Maniac",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Uzumaki": {
+      "status": "TODO",
+      "normTitle": "uzumaki",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Highschool of the Dead": {
+      "status": "TODO",
+      "normTitle": "highschool of the dead",
+      "alias": "Gakuen Mokushiroku: Highschool of the Dead",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Kabaneri of the Iron Fortress": {
+      "status": "TODO",
+      "normTitle": "kabaneri of the iron fortress",
+      "alias": "Koutetsujou no Kabaneri",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Toilet-Bound Hanako-kun": {
+      "status": "TODO",
+      "normTitle": "toilet bound hanako kun",
+      "alias": "Jibaku Shounen Hanako-kun",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Mononoke": {
+      "status": "TODO",
+      "normTitle": "mononoke",
+      "alias": "Mononoke",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Howl's Moving Castle": {
+      "status": "TODO",
+      "normTitle": "howl s moving castle",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Grave of the Fireflies": {
+      "status": "TODO",
+      "normTitle": "grave of the fireflies",
+      "alias": "Hotaru no Haka",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "5 Centimeters per Second": {
+      "status": "TODO",
+      "normTitle": "5 centimeters per second",
+      "alias": "Byousoku 5 Centimeter",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "The Garden of Words": {
+      "status": "TODO",
+      "normTitle": "the garden of words",
+      "alias": "Kotonoha no Niwa",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Paprika": {
+      "status": "TODO",
+      "normTitle": "paprika",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Josee, the Tiger and the Fish": {
+      "status": "TODO",
+      "normTitle": "josee the tiger and the fish",
+      "alias": "Josee to Tora to Sakana-tachi",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Look Back": {
+      "status": "TODO",
+      "normTitle": "look back",
+      "alias": "Look Back",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Run `node tools/build-posters.mjs` on PC to resolve ID, verify 2:3 ratio, and bundle local WebP."
+    },
+    "Devils' Crest": {
+      "status": "TODO",
+      "normTitle": "devils crest",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Not in CURATED_SEED (was auto-added from seasonal feed). Add verified malId/anilistId or preferredUrl if kept in library."
+    },
+    "APO APO World: Giant Baba 90-bun 1-hon Shoubu": {
+      "status": "TODO",
+      "normTitle": "apo apo world giant baba 90 bun 1 hon shoubu",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Not in CURATED_SEED (was auto-added). Add verified malId/anilistId or preferredUrl if kept in library."
+    },
+    "No Game No Life": {
+      "status": "TODO",
+      "normTitle": "no game no life",
+      "alias": "",
+      "anilistId": null,
+      "malId": null,
+      "preferredUrl": "",
+      "note": "Priority title from video (MAL key visual verified; run build script for local WebP + IDs)."
+    }
+  }
+}

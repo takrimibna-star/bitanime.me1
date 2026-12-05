@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme.NoActionBarLaunch" parent="AppTheme.NoActionBar">
+        <item name="android:windowBackground">#060709</item>
+        <item name="android:windowSplashScreenBackground">#060709</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_bitanime_vector</item>
+    </style>
+</resources>
